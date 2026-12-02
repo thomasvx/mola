@@ -5,16 +5,24 @@
 </p>
 <br>
 
-[Download _Mola_.](https://github.com/thomasvx/mola/releases/download/v261129/mola_setup.exe)
+[Download _Mola_.](https://github.com/thomasvx/mola/releases/download/v261202/mola_setup.exe)
 
 * Voer antwoorden en een antwoordmodel in, of importeer resultaten.  
 * Groepeer vragen, vraagsoorten, en leerlingen. Ontdek patronen.  
-* Maak rapporten en deel ze.
-* Bekijk de kwaliteit van vragen.  
+* Maak rapporten en deel ze als Teams-bericht.
+* Bekijk de kwaliteit van vragen.
 
 <br>
 <p align="center">
   <table>
+    <tr>
+      <td width="25%">
+        Voer scores in uit een PDF-scan.
+      </td>
+      <td width="75%">
+        <img src="https://github.com/user-attachments/assets/92a3e859-0204-4588-aa11-20d84d9b0934" width="100%" style="border:8px solid white;"/>
+      </td>
+    </tr>
     <tr>
       <td width="25%">
         Zie deelscores per leerling.
@@ -45,6 +53,14 @@
       </td>
       <td width="75%">
         <img src="https://github.com/user-attachments/assets/10c6031c-02d5-42d4-a2f5-52f838e07b2a" width="100%" style="border:8px solid white;"/>
+      </td>
+    </tr>  
+    <tr>
+      <td width="25%">
+        Deel rapporten automatisch als Teams-bericht.
+      </td>
+      <td width="75%">
+        <img src="https://github.com/user-attachments/assets/31d9f35d-45bf-4efa-a0af-e0678906f3f0" width="100%" style="border:8px solid white;"/>
       </td>
     </tr>
   </table>
