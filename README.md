@@ -59,8 +59,8 @@
       <td width="25%">
         Deel rapporten automatisch als Teams-bericht.
       </td>
-      <td width="75%">
-        <img src="https://github.com/user-attachments/assets/31d9f35d-45bf-4efa-a0af-e0678906f3f0" width="100%" style="border:8px solid white;"/>
+      <td width="75%">        
+        <img src="https://github.com/user-attachments/assets/1166b9ae-9e0d-4987-8373-1c5b180462cd" width="100%" style="border:8px solid white;"/>
       </td>
     </tr>
   </table>
