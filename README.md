@@ -17,7 +17,7 @@
   <table>
     <tr>
       <td width="25%">
-        Voer scores in uit een PDF-scan.
+        Voer scores in terwijl je een PDF-scan bekijkt.
       </td>
       <td width="75%">
         <img src="https://github.com/user-attachments/assets/92a3e859-0204-4588-aa11-20d84d9b0934" width="100%" style="border:8px solid white;"/>
