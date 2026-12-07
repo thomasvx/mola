@@ -5,7 +5,7 @@
 </p>
 <br>
 
-[Download _Mola_.](https://github.com/thomasvx/mola/releases/download/v261206/mola_setup.exe)
+[Download _Mola_.](https://github.com/thomasvx/mola/releases/download/v261207/mola_setup.exe)
 
 * Voer antwoorden en een antwoordmodel in, of importeer resultaten.  
 * Groepeer vragen, vraagsoorten, en leerlingen. Ontdek patronen.  
